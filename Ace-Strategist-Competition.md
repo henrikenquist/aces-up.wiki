@@ -1,4 +1,4 @@
-## Enter the competition
+## How to join
 
 [Download](https://github.com/henrikenquist/aces-up) the code, read the docs (or watch the ultra-short demo video), and start designing your strategy on how solve the solitaire *Aces Up* in the best way.
 
@@ -8,7 +8,7 @@ When you found the golden strategy, enter the competition and become the ultimat
 
 Good luck!
 
-## Rules
+## Guidelines
 
 1. Use any rules you like for your strategy, mine or your own (plz share them).
 2. Use the default settings (Game option 3 -> "Edit settings?" n)
