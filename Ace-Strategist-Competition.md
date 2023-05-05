@@ -1,4 +1,4 @@
-# Enter the competition
+## Enter the competition
 
 [Download](https://github.com/henrikenquist/aces-up) the code, read the docs (or watch the ultra-short demo video), and start designing your strategy on how solve the solitaire *Aces Up* in the best way.
 
