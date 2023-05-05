@@ -1,6 +1,6 @@
 ## How to join
 
-[Download](https://github.com/henrikenquist/aces-up) the code, read the docs (or watch the ultra-short demo video), and start designing your strategy on how solve the solitaire *Aces Up* in the best way.
+[Download](https://github.com/henrikenquist/aces-up) the code, read the docs (or watch the ultra-short demo video), and start designing your strategy on how to solve the solitaire *Aces Up* in the best way.
 
 When you found the golden strategy, enter the competition and become the ultimate *Ace* by [beating the odds](https://github.com/henrikenquist/aces-up/wiki/Leaderboard) (of others).
 
