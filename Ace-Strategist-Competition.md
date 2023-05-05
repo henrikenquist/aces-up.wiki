@@ -10,6 +10,8 @@ Submit your best strategies and win eternal glory, respect - and this: 🏆
 2. You can submit many strategies. That will grow the table and I like that!
 3. There will only be one winner of this competition, but all will benefit from the collective result.
 
+Use a sufficient number of games for your odds. One game won of one game played has the odds of 1, and that is just lazy.
+
 ## How to submit
 
 (I really don't know yet, via the wiki would be easiest I think)
