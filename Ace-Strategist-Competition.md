@@ -15,7 +15,7 @@ Use ...
 1. ... any rules you like for your strategy, mine or your own (plz share them).
 2. ... new decks
 2. ... the default settings (Game option 3 -> "Edit settings?" n)
-3. ... a sufficient number of games for your odds \*
+3. ... a sufficient number of decks per strategy \*
 
 You can submit many strategies. That will improve the leaderboard stats and I like that!
 
