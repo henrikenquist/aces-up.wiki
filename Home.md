@@ -27,6 +27,8 @@ The most simple form of playing a game consists of one deck and the default stra
 
 The most complex form of playing involves many decks, each of which are played using each of the auto-generated strategies, which in turn are based on your custom list of rules - repeated in sessions!
 
+You can do almost anything in between. It's up to you.
+
 The latter is the most fun but might challenge both your CPU-fans and your patience (wait for the beep, Windows only).
 
 ## Game Center
