@@ -25,7 +25,7 @@ Decks and moves (and more) for won games are stored in the database. Therefore i
 | 715.3 | 3         | 500 000 | 699       |
 |       |           |         |           |
 
-## Using *Aces Up - Solitaire Strategies*
+## Using *Aces Up Strategies*
 
 The most simple form of playing a game consists of one deck and the default strategy (rule 0, highest card).
 
