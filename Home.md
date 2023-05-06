@@ -2,7 +2,11 @@
 
 To explore which strategy (combination and order of move rules) has the best odds of winning the game of _Aces Up_.
 
-For more information see [README](https://github.com/henrikenquist/aces-up#readme) or [demo video](link goes here).
+Current [Leaderboard](https://github.com/henrikenquist/aces-up/wiki/Leaderboard)
+
+Join the [Ace Strategist Competition](https://github.com/henrikenquist/aces-up/wiki/Ace-Strategist-Competition)
+
+For more information see [README](https://github.com/henrikenquist/aces-up#readme) or [demo video](link goes here)
 
 ## Example results
 
