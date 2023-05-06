@@ -2,11 +2,13 @@
 
 To explore which strategy (combination and order of move rules) has the best odds of winning the game of _Aces Up_.
 
+For more information see [README](https://github.com/henrikenquist/aces-up#readme) or [demo video](link goes here).
+
 ## Example results
 
 Since the number of unique decks is 52! (~8x10<sup>67</sup>), the number of games needed for each strategy to get a good estimate of the odds is also probably quite large. I haven't done the math, but neither did Stanislaw Ulam for the _Canfield Solitaire_ in 1946, who instead turned to John von Neumann and ran [simulations on the ENIAC](https://permalink.lanl.gov/object/tr?what=info:lanl-repo/lareport/LA-UR-88-9068) - and voilà! [Monte Carlo simulations](https://youtu.be/OgO1gpXSUzU?t=56) were born.  
 
-The following (incomplete) table is created using game option 3 and running a session of batches with new decks and default flag settings.
+The sample table below is created using game option 3 and running a session of batches with new decks and default flag settings.
 
 Decks and moves (and more) for won games are stored in the database. Therefore it is possible to do a more rigid analysis of which strategies are best - not only looking at the odds. This kind of table doesn't paint the whole picture!
 
@@ -19,11 +21,11 @@ Decks and moves (and more) for won games are stored in the database. Therefore i
 | 715.3 | 3         | 500 000 | 699       |
 |       |           |         |           |
 
-## Running the software
+## Using *Aces Up - Solitaire Strategies*
 
 The most simple form of playing a game consists of one deck and the default strategy (rule 0, highest card).
 
-The most complex form of playing involves many decks, each of which are played using each of the auto-generated strategies, which in turn are based on your custom list of rules.
+The most complex form of playing involves many decks, each of which are played using each of the auto-generated strategies, which in turn are based on your custom list of rules - repeated in sessions!
 
 The latter is the most fun but might challenge both your CPU-fans and your patience (wait for the beep, Windows only).
 
