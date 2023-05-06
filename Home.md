@@ -1,6 +1,6 @@
 ## Aim
 
-To explore which strategy (combination and order of move rules) has the best odds of winning the game of _Aces Up_.
+To explore which strategy (combination and order of move rules) has the best odds of winning the _Aces Up_ solitaire.
 
 Current [Leaderboard](https://github.com/henrikenquist/aces-up/wiki/Leaderboard)
 
