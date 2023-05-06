@@ -2,11 +2,11 @@
 
 To explore which strategy (combination and order of move rules) has the best odds of winning the _Aces Up_ solitaire.
 
+## How is it going?
+
 Current [Leaderboard](https://github.com/henrikenquist/aces-up/wiki/Leaderboard)
 
 Join the [Ace Strategist Competition](https://github.com/henrikenquist/aces-up/wiki/Ace-Strategist-Competition)
-
-For more information see [README](https://github.com/henrikenquist/aces-up#readme) or [demo video](link goes here)
 
 ## Example results
 
@@ -88,3 +88,8 @@ have been discarded except for the four aces, thus the name of the game.
 Source: https://en.wikipedia.org/wiki/Aces_Up
 
 Already tired of this game? Try some of its [variations](http://www.solitairelaboratory.com/acesup.html)!
+
+
+## More info
+
+For more information see [README](https://github.com/henrikenquist/aces-up#readme) or [demo video](link goes here)
