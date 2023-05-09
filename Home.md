@@ -57,7 +57,7 @@ Select option:
 
 Test your strategies [online](https://enquist.pythonanywhere.com/). No download needed!
 
-WARNING No results will be stored in the database when running online. Copy your results from the console!
+**WARNING** No results will be stored in the database when running online. Copy your results from the console!
 
 ## Aces Up - The card game
 
