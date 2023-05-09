@@ -53,11 +53,11 @@ q - Quit
 Select option:
 ```
 
-## Play online (upcoming feature)
+## Play online
+
+Test your strategies [online](https://enquist.pythonanywhere.com/). No download needed!
 
 WARNING No results will be stored in the database when running online. Copy your results from the console!
-
-<iframe style="width: 640; height: 480; border: none;" name="embedded_python_anywhere" src="https://www.pythonanywhere.com/embedded3/"></iframe>
 
 ## Aces Up - The card game
 
