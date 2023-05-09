@@ -29,6 +29,6 @@ There will only be one winner of this competition, but all humankind will benefi
 
 ## Play online (upcoming feature)
 
-**WARNING** No results will be stored in the database when running online. Copy your results from the console!
+Test your strategies [online](https://enquist.pythonanywhere.com/). No download needed!
 
-<iframe style="width: 640; height: 480; border: none;" name="embedded_python_anywhere" src="https://www.pythonanywhere.com/embedded3/"></iframe>
+**WARNING** No results will be stored in the database when running online. Copy your results from the console!
