@@ -27,7 +27,7 @@ There will only be one winner of this competition, but all humankind will benefi
 
 \* One game won of one game played has the odds of 1, and that is just lazy.
 
-## Play online (upcoming feature)
+## Play online
 
 Test your strategies [online](https://enquist.pythonanywhere.com/). No download needed!
 
