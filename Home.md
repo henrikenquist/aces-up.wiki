@@ -18,6 +18,7 @@ Decks and moves (and more) for won games are stored in the database. Therefore i
 
 | Odds  | Strategy  | Decks   | Solutions |
 | ----- | --------- | ------- | --------- |
+| 65.3  | 800,100,4 | 500 000 | 7 656     |
 | 84.4  | 800,200,2 | 500 000 | 5 927     |
 | 121.0 | 4         | 500 000 | 4 131     |
 | 150.6 | 0         | 500 000 | 3 320     |
