@@ -1,6 +1,6 @@
 | # | Player | Odds | Strategy | Decks| Solutions | Date | Link |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🔥 | Leo | 65.3 | 800,100,4 | 500,000 | 7,656 | 2023-05-17 |
+| 🔥 | Leo | 65.3 | 800,100,4 | 500,000 | 7,656 | 2023-05-17 | [submission](https://github.com/henrikenquist/aces-up/discussions/2#discussioncomment-5929887) |
 | 🏃🏽 | Henrik | 84.4 | 800,200,2 | 500,000| 5,927 | 2023-05-05 | |
 | 🧗🏽 |  |  |  |  |  |  |
 | 4 |  |  |  |  |  |  |
