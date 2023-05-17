@@ -31,4 +31,6 @@ There will only be one winner of this competition, but all humankind will benefi
 
 Test your strategies [online](https://enquist.pythonanywhere.com/). No download needed!
 
-**WARNING** No results will be stored in the database when running online. Copy your results from the console!
+Copy your results from the console and paste into your submission ([example](https://github.com/henrikenquist/aces-up/discussions/2#discussioncomment-5929887)).
+
+**WARNING:** No results will be stored in the database when running online!
