@@ -1,10 +1,10 @@
 ## How to join
 
-- Run *Aces Up Strategies* using the [online demo](https://enquist.pythonanywhere.com/) or [download](https://github.com/henrikenquist/aces-up) the code and run locally
-
 - Read the [docs](https://github.com/henrikenquist/aces-up#readme) or watch the ultra-short [demo video](link goes here)
 
 - Design your strategies to solve the solitaire *Aces Up* in the best way
+
+- Run *Aces Up Strategies* using the [online demo](https://enquist.pythonanywhere.com/) or [download](https://github.com/henrikenquist/aces-up) the code and run locally
 
 When you found the golden strategy, enter the competition and become the ultimate *Ace* by [beating the odds](https://github.com/henrikenquist/aces-up/wiki/Leaderboard) (of others).
 
