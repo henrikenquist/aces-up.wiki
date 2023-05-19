@@ -2,7 +2,7 @@
 
 Create the golden strategy, enter the competition and become the ultimate *Ace* by [beating the odds](https://github.com/henrikenquist/aces-up/wiki/Leaderboard) (of others).
 
-1. Read the [docs](https://github.com/henrikenquist/aces-up#readme) or watch the shortish [demo video](https://youtu.be/g9ONYG44vq8)
+1. Read the [docs](https://github.com/henrikenquist/aces-up#readme), watch the shortish [demo video](https://youtu.be/g9ONYG44vq8) or head over to [Scratch](https://scratch.mit.edu/projects/852046666)
 
 2. Design your strategies to solve the solitaire *Aces Up* in the best way
 
