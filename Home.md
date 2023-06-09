@@ -24,7 +24,6 @@ Decks and moves (and more) for won games are stored in the database. Therefore i
 | 150.6 | 0         | 500 000 | 3 320     |
 | 176.4 | 1000      | 500 000 | 2 835     |
 | 715.3 | 3         | 500 000 | 699       |
-|       |           |         |           |
 
 ## Using *Aces Up Strategies*
 
