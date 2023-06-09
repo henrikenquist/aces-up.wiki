@@ -93,4 +93,4 @@ Already tired of this game? Try some of its [variations](http://www.solitairelab
 
 ## More info
 
-For more information see [README](https://github.com/henrikenquist/aces-up#readme) or [demo video](link goes here)
+For more information see [README](https://github.com/henrikenquist/aces-up#readme), watch the shortish [demo video](https://youtu.be/g9ONYG44vq8) or head over to [Scratch](https://scratch.mit.edu/projects/852046666)
